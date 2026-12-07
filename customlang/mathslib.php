@@ -26,12 +26,12 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['anunexpectederroroccured'] = 'đã xảy ra lỗi không mong muốn';
-$string['cannotassigntoconstant'] = 'không thể gán giá trị cho hằng \'{$a}\\';
-$string['cannotredefinebuiltinfunction'] = 'không thể định nghĩa lại hàm dựng sẵn \'{$a}()\\';
+$string['cannotassigntoconstant'] = 'không thể gán giá trị cho hằng \'{$a}\' ';
+$string['cannotredefinebuiltinfunction'] = 'không thể định nghĩa lại hàm dựng sẵn \'{$a}()\' ';
 $string['divisionbyzero'] = 'chia cho số không';
 $string['expectingaclosingbracket'] = 'đang chờ dấu ngoặc đóng';
-$string['illegalcharactergeneral'] = 'ký tự không hợp lệ \'{$a}\\';
-$string['illegalcharacterunderscore'] = 'ký tự không hợp lệ \'_\\';
+$string['illegalcharactergeneral'] = 'ký tự không hợp lệ \'{$a}\' ';
+$string['illegalcharacterunderscore'] = 'ký tự không hợp lệ \'_\' ';
 $string['implicitmultiplicationnotallowed'] = 'đang chờ toán tử; không cho phép phép nhân ngầm định.';
 $string['internalerror'] = 'lỗi nội bộ';
 $string['operatorlacksoperand'] = 'toán tử \'{$a}\' thiếu toán hạng';

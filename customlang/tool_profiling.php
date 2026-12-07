@@ -26,8 +26,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['calls'] = 'Lời gọi hàm';
-$string['cannotfindanyrunforrunid'] = 'Rất tiếc, không tìm thấy lần chạy profiling \'{$a}\\';
-$string['cannotfindanyrunforurl'] = 'Rất tiếc, không tìm thấy lần chạy profiling nào cho URL \'{$a}\\';
+$string['cannotfindanyrunforrunid'] = 'Rất tiếc, không tìm thấy lần chạy profiling \'{$a}\' ';
+$string['cannotfindanyrunforurl'] = 'Rất tiếc, không tìm thấy lần chạy profiling nào cho URL \'{$a}\' ';
 $string['comment'] = 'Nhận xét';
 $string['cputime'] = 'Thời gian CPU';
 $string['detailview'] = 'Tóm tắt lần chạy';

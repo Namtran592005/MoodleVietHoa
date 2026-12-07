@@ -106,7 +106,7 @@ $string['testplanexplanation'] = 'Công cụ này tạo một tệp kế hoạch
 
 Kế hoạch kiểm thử này được thiết kế để hoạt động cùng với {$a}, giúp chạy kế hoạch kiểm thử trong một môi trường Moodle cụ thể dễ dàng hơn, thu thập thông tin về các lần chạy và so sánh kết quả. Vì vậy, bạn cần tải xuống và sử dụng tập lệnh test_runner.sh của nó hoặc làm theo hướng dẫn cài đặt và sử dụng.
 
-Bạn cần đặt mật khẩu cho người dùng khóa học trong config.php (ví dụ: $CFG->tool_generator_users_password = \'moodle\\';
+Bạn cần đặt mật khẩu cho người dùng khóa học trong config.php (ví dụ: $CFG->tool_generator_users_password = \'moodle\' ';
 $string['testplansize_0'] = 'XS ({$a->users} người dùng, {$a->loops} vòng lặp và thời gian rampup {$a->rampup})';
 $string['testplansize_1'] = 'S ({$a->users} người dùng, {$a->loops} vòng lặp và thời gian rampup {$a->rampup})';
 $string['testplansize_2'] = 'M ({$a->users} người dùng, {$a->loops} vòng lặp và thời gian rampup {$a->rampup})';

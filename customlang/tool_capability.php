@@ -38,6 +38,6 @@ $string['nodifferences'] = 'Không có điểm khác biệt nào giữa các vai
 $string['onlydiff'] = 'Chỉ hiển thị điểm khác biệt';
 $string['pluginname'] = 'Tổng quan về quyền năng lực';
 $string['privacy:metadata'] = 'Plugin Tổng quan về quyền năng lực không lưu trữ dữ liệu cá nhân nào.';
-$string['reportforcapability'] = 'Báo cáo về quyền năng lực \'{$a}\\';
+$string['reportforcapability'] = 'Báo cáo về quyền năng lực \'{$a}\' ';
 $string['reportsettings'] = 'Cài đặt báo cáo';
 $string['roleslabel'] = 'Vai trò:';

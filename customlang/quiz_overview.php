@@ -83,5 +83,5 @@ $string['showattempts'] = 'Chỉ hiển thị / tải xuống các lần làm b�
 $string['showdetailedmarks'] = 'Điểm cho từng câu hỏi';
 $string['showinggraded'] = 'Chỉ hiển thị lần làm bài đã được chấm điểm của mỗi người dùng.';
 $string['showinggradedandungraded'] = 'Hiển thị các lần làm bài đã và chưa được chấm điểm của mỗi người dùng. Lần làm bài đã được chấm điểm của mỗi người dùng được tô sáng. Phương pháp tính điểm cho bài kiểm tra này là {$a}.';
-$string['studentingroup'] = '\'{$a->coursestudent}\' trong nhóm \'{$a->groupname}\\';
+$string['studentingroup'] = '\'{$a->coursestudent}\' trong nhóm \'{$a->groupname}\' ';
 $string['studentingrouplong'] = '\'{$a->coursestudent}\' trong nhóm này';

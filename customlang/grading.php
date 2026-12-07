@@ -25,7 +25,7 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['activemethodinfo'] = '\'{$a->method}\' được chọn làm phương pháp chấm điểm đang hoạt động cho khu vực \'{$a->area}\\';
+$string['activemethodinfo'] = '\'{$a->method}\' được chọn làm phương pháp chấm điểm đang hoạt động cho khu vực \'{$a->area}\' ';
 $string['activemethodinfonone'] = 'Không có phương pháp chấm điểm nâng cao nào được chọn cho khu vực \'{$a->area}\'. Phương pháp chấm điểm trực tiếp đơn giản sẽ được sử dụng.';
 $string['changeactivemethod'] = 'Thay đổi phương pháp chấm điểm đang hoạt động thành';
 $string['clicktoclose'] = 'nhấp để đóng';

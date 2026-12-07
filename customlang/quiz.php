@@ -242,7 +242,7 @@ $string['connectionok'] = 'Đã khôi phục kết nối mạng. Bạn có thể
 $string['containercategorycreated'] = 'Danh mục này được tạo để lưu trữ tất cả danh mục gốc đã được chuyển lên cấp hệ thống vì các lý do nêu dưới đây.';
 $string['continueattemptquiz'] = 'Tiếp tục lần làm bài';
 $string['continuepreview'] = 'Tiếp tục bản xem trước gần nhất';
-$string['copyingfrom'] = 'Đang tạo bản sao của câu hỏi \'{$a}\\';
+$string['copyingfrom'] = 'Đang tạo bản sao của câu hỏi \'{$a}\' ';
 $string['copyingquestion'] = 'Đang sao chép câu hỏi';
 $string['correct'] = 'Đúng';
 $string['correctanswer'] = 'Đáp án đúng';
@@ -322,7 +322,7 @@ $string['editquestion'] = 'Chỉnh sửa câu hỏi';
 $string['editquestions'] = 'Chỉnh sửa câu hỏi';
 $string['editquiz'] = 'Chỉnh sửa bài kiểm tra';
 $string['editquizquestions'] = 'Chỉnh sửa câu hỏi trong bài kiểm tra';
-$string['emailconfirmautosubmitsmall'] = 'Cảm ơn bạn đã gửi câu trả lời cho \'{$a->quizname}\\';
+$string['emailconfirmautosubmitsmall'] = 'Cảm ơn bạn đã gửi câu trả lời cho \'{$a->quizname}\' ';
 $string['emailconfirmbody'] = 'Xin chào {$a->username},
 
 Cảm ơn bạn đã gửi câu trả lời cho \'{$a->quizname}\' trong khóa học \'{$a->coursename}\' lúc {$a->submissiontime}.
@@ -337,7 +337,7 @@ Thời gian làm bài kiểm tra \'{$a->quizname}\' trong khóa học \'{$a->cou
 Thông báo này xác nhận rằng câu trả lời của bạn đã được lưu.
 
 Bạn có thể truy cập bài kiểm tra này tại {$a->quizurl}.';
-$string['emailconfirmsmall'] = 'Cảm ơn bạn đã gửi câu trả lời cho \'{$a->quizname}\\';
+$string['emailconfirmsmall'] = 'Cảm ơn bạn đã gửi câu trả lời cho \'{$a->quizname}\' ';
 $string['emailconfirmsubject'] = 'Xác nhận bài nộp: {$a->quizname}';
 $string['emailmanualgradedbody'] = 'Xin chào {$a->studentname},
 
@@ -741,7 +741,7 @@ $string['percentcorrect'] = 'Phần trăm đúng';
 $string['pleaseclose'] = 'Yêu cầu của bạn đã được xử lý. Bây giờ bạn có thể đóng cửa sổ này';
 $string['pluginadministration'] = 'Quản trị bài kiểm tra';
 $string['pluginname'] = 'Bài kiểm tra';
-$string['popup'] = 'Hiển thị bài kiểm tra trong cửa sổ \'bảo mật\\';
+$string['popup'] = 'Hiển thị bài kiểm tra trong cửa sổ \'bảo mật\' ';
 $string['popupblockerwarning'] = 'Phần này của bài kiểm tra đang ở chế độ bảo mật, nghĩa là bạn cần làm bài kiểm tra trong một cửa sổ bảo mật. Vui lòng tắt trình chặn cửa sổ bật lên. Xin cảm ơn.';
 $string['popupnotice'] = 'Học viên sẽ thấy bài kiểm tra này trong một cửa sổ bảo mật';
 $string['precreateattempts'] = 'Tạo trước các lần làm bài';
@@ -1032,8 +1032,8 @@ $string['score'] = 'Điểm thô';
 $string['scores'] = 'Điểm';
 $string['search:activity'] = 'Bài kiểm tra - thông tin hoạt động';
 $string['searchbyname'] = 'Tìm kiếm theo tên...';
-$string['sectionheadingedit'] = 'Chỉnh sửa tiêu đề \'{$a}\\';
-$string['sectionheadingremove'] = 'Gỡ bỏ tiêu đề \'{$a}\\';
+$string['sectionheadingedit'] = 'Chỉnh sửa tiêu đề \'{$a}\' ';
+$string['sectionheadingremove'] = 'Gỡ bỏ tiêu đề \'{$a}\' ';
 $string['sectionnoname'] = 'Mục chưa có tiêu đề';
 $string['seequestions'] = '(Xem câu hỏi)';
 $string['select'] = 'Chọn';

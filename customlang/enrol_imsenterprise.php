@@ -86,7 +86,7 @@ $string['settingshortname'] = 'Thẻ mô tả IMS cho tên ngắn khóa học';
 $string['settingshortnamedescription'] = 'Tên ngắn là trường bắt buộc của khóa học, vì vậy bạn phải xác định thẻ mô tả được chọn trong tệp IMS Enterprise';
 $string['settingsummary'] = 'Thẻ mô tả IMS cho phần tóm tắt khóa học';
 $string['settingsummarydescription'] = 'Đây là trường tùy chọn, hãy chọn \'Để trống\' nếu bạn không muốn chỉ định phần tóm tắt khóa học';
-$string['sourcedidfallback'] = 'Sử dụng \'sourcedid\' làm userid của người dùng nếu không tìm thấy trường \'userid\\';
+$string['sourcedidfallback'] = 'Sử dụng \'sourcedid\' làm userid của người dùng nếu không tìm thấy trường \'userid\' ';
 $string['sourcedidfallback_desc'] = 'Trong dữ liệu IMS, trường <sourcedid> thể hiện mã ID ổn định của một người trong hệ thống nguồn. Trường <userid> là một trường riêng, cần chứa mã ID người dùng sử dụng để đăng nhập. Trong nhiều trường hợp, hai mã này có thể giống nhau nhưng không phải lúc nào cũng vậy.
 
 Một số hệ thống thông tin học viên không xuất trường <userid>. Nếu gặp trường hợp này, bạn nên bật cài đặt để sử dụng <sourcedid> làm ID người dùng Moodle. Nếu không, hãy tắt cài đặt này.';

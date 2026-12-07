@@ -26,14 +26,14 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['email:accident'] = 'Nếu bạn không yêu cầu email này, hãy nhấn tiếp tục để vô hiệu hóa lần đăng nhập. Nếu bạn nhấn vào liên kết do nhầm lẫn, hãy nhấn hủy và sẽ không có hành động nào được thực hiện.';
-$string['email:browseragent'] = 'Chi tiết trình duyệt của yêu cầu này là: \'{$a}\\';
+$string['email:browseragent'] = 'Chi tiết trình duyệt của yêu cầu này là: \'{$a}\' ';
 $string['email:geoinfo'] = 'Yêu cầu này có vẻ bắt nguồn từ khoảng:';
 $string['email:greeting'] = 'Xin chào {$a} &#128075;';
 $string['email:ipinfo'] = 'Chi tiết yêu cầu đăng nhập:';
 $string['email:link'] = 'liên kết xác minh';
 $string['email:loginlink'] = 'Hoặc nếu bạn đang dùng cùng thiết bị, hãy dùng {$a} này.';
 $string['email:message'] = 'Đây là mã xác minh của bạn cho {$a->sitename} ({$a->siteurl}).';
-$string['email:originatingip'] = 'Yêu cầu đăng nhập này được thực hiện từ \'{$a}\\';
+$string['email:originatingip'] = 'Yêu cầu đăng nhập này được thực hiện từ \'{$a}\' ';
 $string['email:revokelink'] = 'Nếu không phải bạn, bạn có thể {$a}.';
 $string['email:revokesuccess'] = 'Mã này đã được thu hồi thành công. Tất cả phiên của người dùng này đã kết thúc.
     Email sẽ không thể dùng làm yếu tố cho đến khi xác minh bảo mật tài khoản.';

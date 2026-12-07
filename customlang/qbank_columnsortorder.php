@@ -25,12 +25,12 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$string['addcolumn'] = 'Thêm cột \'{$a}\\';
+$string['addcolumn'] = 'Thêm cột \'{$a}\' ';
 $string['addcolumns'] = 'Thêm cột';
 $string['auto'] = 'Tự động';
 $string['columnwidth'] = 'Độ rộng cột (pixel)';
 $string['invalidwidth'] = 'Độ rộng phải ít nhất là {$a}.';
-$string['movecolumn'] = 'Di chuyển cột \'{$a}\\';
+$string['movecolumn'] = 'Di chuyển cột \'{$a}\' ';
 $string['pluginname'] = 'Thứ tự sắp xếp cột';
 $string['privacy:metadata:preference:colsize'] = 'Plugin ngân hàng câu hỏi Thứ tự sắp xếp cột lưu tùy chọn của người dùng về kích thước cột.';
 $string['privacy:metadata:preference:enabledcol'] = 'Plugin ngân hàng câu hỏi Thứ tự sắp xếp cột lưu tùy chọn của người dùng về thứ tự các cột.';
@@ -41,7 +41,7 @@ $string['qbankcolumnsortorder'] = 'Thứ tự sắp xếp cột';
 $string['qbankgotocolumnsort'] = 'Bạn có thể thay đổi thứ tự các cột trong ngân hàng câu hỏi tại trang {$a}.';
 $string['qbankgotomanageqbanks'] = 'Bạn có thể xóa một cột bằng cách tắt plugin trong <a href=\'{$a}\'>Quản lý plugin ngân hàng câu hỏi</a>.';
 $string['qbanksortdescription'] = 'Thứ tự liệt kê các plugin bên dưới quyết định thứ tự các cột trong ngân hàng câu hỏi.';
-$string['removecolumn'] = 'Xóa cột \'{$a}\\';
+$string['removecolumn'] = 'Xóa cột \'{$a}\' ';
 $string['resetcolumns'] = 'Đặt lại cột';
 $string['resize'] = 'Đổi kích thước';
 $string['resizecolumn'] = 'Đổi kích thước cột {$a}';

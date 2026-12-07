@@ -34,7 +34,7 @@ $string['backdrop_help'] = 'Bạn có thể dùng lớp phủ nền để làm n
 Lưu ý: Lớp phủ nền không tương thích với một số phần của trang, chẳng hạn như thanh điều hướng.';
 $string['below'] = 'Phía dưới';
 $string['block'] = 'Khối';
-$string['block_named'] = 'Khối có tên \'{$a}\\';
+$string['block_named'] = 'Khối có tên \'{$a}\' ';
 $string['cachedef_stepdata'] = 'Danh sách các bước trong hướng dẫn người dùng';
 $string['cachedef_tourdata'] = 'Danh sách thông tin về các hướng dẫn người dùng đã bật, được truy xuất trên mỗi trang';
 $string['confirmstepremovalquestion'] = 'Bạn có chắc chắn muốn xóa bước này không?';
@@ -166,7 +166,7 @@ $string['resumetour'] = 'Tiếp tục';
 $string['right'] = 'Bên phải';
 $string['select_block'] = 'Chọn một khối';
 $string['selector_defaulttitle'] = 'Nhập tiêu đề mô tả';
-$string['selectordisplayname'] = 'Bộ chọn CSS khớp với \'{$a}\\';
+$string['selectordisplayname'] = 'Bộ chọn CSS khớp với \'{$a}\' ';
 $string['selecttype'] = 'Chọn loại bước';
 $string['sharedtourslink'] = 'Kho lưu trữ hướng dẫn';
 $string['showtoureachtime'] = 'mỗi khi bộ lọc khớp';

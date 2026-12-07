@@ -52,7 +52,7 @@ $string['error_defaulticon'] = 'Một phần mở rộng tệp khác cùng loạ
 $string['error_extension'] = 'Phần mở rộng loại tệp <strong>{$a}</strong> đã tồn tại hoặc không hợp lệ. Phần mở rộng tệp phải là duy nhất và không được chứa ký tự đặc biệt.';
 $string['error_notfound'] = 'Không tìm thấy loại tệp có phần mở rộng {$a}.';
 $string['extension'] = 'Phần mở rộng';
-$string['extension_help'] = 'Phần mở rộng tên tệp không có dấu chấm, ví dụ: \'mobi\\';
+$string['extension_help'] = 'Phần mở rộng tên tệp không có dấu chấm, ví dụ: \'mobi\' ';
 $string['groups'] = 'Nhóm loại';
 $string['groups_help'] = 'Danh sách tùy chọn các nhóm loại tệp mà loại này thuộc về. Đây là các danh mục chung như \'tài liệu\' và \'hình ảnh\'.';
 $string['icon'] = 'Biểu tượng tệp';
@@ -60,7 +60,7 @@ $string['icon_help'] = 'Tên tệp biểu tượng.
 
 Danh sách biểu tượng được lấy từ thư mục /pix/f bên trong bản cài đặt Moodle. Bạn có thể thêm biểu tượng tùy chỉnh vào thư mục này nếu cần.';
 $string['mimetype'] = 'Loại MIME';
-$string['mimetype_help'] = 'Loại MIME gắn với loại tệp này, ví dụ: \'application/x-mobipocket-ebook\\';
+$string['mimetype_help'] = 'Loại MIME gắn với loại tệp này, ví dụ: \'application/x-mobipocket-ebook\' ';
 $string['pluginname'] = 'Loại tệp';
 $string['privacy:metadata'] = 'Plugin Loại tệp không lưu trữ dữ liệu cá nhân.';
 $string['revert'] = 'Khôi phục {$a} về mặc định của Moodle';
