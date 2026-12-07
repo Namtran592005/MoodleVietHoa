@@ -49,3 +49,7 @@ $string['wildcardvalues'] = 'Giá trị ký tự đại diện';
 $string['wildcardvaluesgenerated'] = 'Các giá trị ký tự đại diện đã tạo';
 $string['willconverttocalculated'] = 'Nếu được bật, <strong>Lưu thành câu hỏi mới</strong> sẽ lưu thành một câu hỏi tính toán mới';
 $string['youmustaddatleastonevalue'] = 'Bạn phải thêm ít nhất một bộ giá trị ký tự đại diện trước khi có thể lưu câu hỏi này.';
+
+// Added for Moodle 5.3.2.
+$string['setstodisplay'] = 'Các bộ giá trị cần hiển thị';
+$string['setstogenerate'] = 'Các bộ giá trị cần tạo';

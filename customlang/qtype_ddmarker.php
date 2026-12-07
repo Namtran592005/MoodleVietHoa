@@ -109,3 +109,6 @@ $string['stateincorrectlyplaced'] = 'Cho biết những dấu nào được đ�
 $string['summariseplace'] = '{$a->no}. {$a->text}';
 $string['summariseplaceno'] = 'Vùng thả {$a}';
 $string['ytop'] = 'Trên cùng';
+
+// Added for Moodle 5.3.2.
+$string['label'] = 'Văn bản';

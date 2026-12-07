@@ -468,3 +468,6 @@ $string['yourassessmentfor'] = 'Đánh giá của bạn dành cho {$a}';
 $string['yourgrades'] = 'Điểm của bạn';
 $string['yoursubmission'] = 'Bài nộp của bạn';
 $string['yoursubmissionwithassessments'] = 'Bài nộp của bạn cùng các bài đánh giá';
+
+// Added for Moodle 5.3.2.
+$string['allocationmethod'] = 'Phương pháp phân bổ';

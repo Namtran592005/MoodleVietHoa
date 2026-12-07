@@ -2,15 +2,15 @@
 
 # Gói ngôn ngữ tiếng Việt cho Moodle
 
-Gói ngôn ngữ tiếng Việt và các chuỗi ngôn ngữ tùy biến dành cho **Moodle LMS 5.3.1+**.
+Gói ngôn ngữ tiếng Việt và các chuỗi ngôn ngữ tùy biến dành cho **Moodle LMS 5.3.2+**.
 
-Repository này chứa bộ file ngôn ngữ tiếng Việt đã hoàn thiện cho Moodle 5.3.1+. Các giá trị tiếng Anh có tính chất trung lập về ngôn ngữ, thuật ngữ kỹ thuật, mã hệ thống, tên sản phẩm hoặc giá trị cần giữ nguyên được bảo toàn theo chủ ý.
+Repository này chứa bộ file ngôn ngữ tiếng Việt đã hoàn thiện cho Moodle 5.3.2+. Các giá trị tiếng Anh có tính chất trung lập về ngôn ngữ, thuật ngữ kỹ thuật, mã hệ thống, tên sản phẩm hoặc giá trị cần giữ nguyên được bảo toàn theo chủ ý.
 
 ## Nội dung chính
 
-- Bao phủ source ngôn ngữ production của Moodle 5.3.1+.
-- Có đầy đủ các khóa chuỗi được tìm thấy trong source core Moodle 5.3.1+ dùng để đối chiếu.
-- Bổ sung bản dịch tiếng Việt cho 41 khóa còn thiếu trong gói ban đầu.
+- Bao phủ source ngôn ngữ production của Moodle 5.3.2+.
+- Có đầy đủ các khóa chuỗi được tìm thấy trong source core Moodle 5.3.2+ dùng để đối chiếu.
+- Bổ sung bản dịch tiếng Việt cho 48 khóa còn thiếu trong gói ban đầu.
 - Giữ nguyên các giá trị tiếng Anh cần thiết như múi giờ, mã quốc gia, mã kỹ thuật, tên sản phẩm và các giá trị hệ thống khác.
 - Bao gồm các chuỗi tùy biến của giao diện `theme_academi.php` có trong gói gốc.
 
@@ -20,7 +20,7 @@ Repository này chứa bộ file ngôn ngữ tiếng Việt đã hoàn thiện c
 MoodleVietHoa/
 ├── customlang/                         # Các file PHP ngôn ngữ để import
 ├── dist/
-│   └── customlang_vi_moodle531_completed.zip
+│   └── customlang_vi_moodle532_completed.zip
 ├── LICENSE                              # Toàn văn GNU GPL v3.0
 ├── README.md                            # Tài liệu tiếng Anh
 └── README.vi.md                         # Tài liệu tiếng Việt
@@ -30,7 +30,7 @@ Các file trong `customlang/` được giữ ở dạng phẳng, đúng với c�
 
 ## Cài đặt
 
-1. Tải file [`dist/customlang_vi_moodle531_completed.zip`](dist/customlang_vi_moodle531_completed.zip), hoặc tự tạo file ZIP chứa trực tiếp các file PHP bên trong thư mục `customlang/`.
+1. Tải file [`dist/customlang_vi_moodle532_completed.zip`](dist/customlang_vi_moodle532_completed.zip), hoặc tự tạo file ZIP chứa trực tiếp các file PHP bên trong thư mục `customlang/`.
 2. Đăng nhập Moodle bằng tài khoản quản trị viên.
 3. Mở **Quản trị trang → Ngôn ngữ → Tùy biến ngôn ngữ**.
 4. Chọn tiếng Việt (`vi`) và tải gói ngôn ngữ nếu Moodle yêu cầu.
@@ -41,19 +41,19 @@ Tên menu có thể khác đôi chút tùy theo ngôn ngữ quản trị và cá
 
 ## Tương thích
 
-- Phiên bản mục tiêu: **Moodle LMS 5.3.1+**
-- Nhánh/release dùng để đối chiếu: **MOODLE_5031 / Moodle 5.3.1+**
+- Phiên bản mục tiêu: **Moodle LMS 5.3.2+**
+- Nhánh/release dùng để đối chiếu: **MOODLE_5032 / Moodle 5.3.2+**
 - Định dạng: các file PHP custom language của Moodle
 - Bảng mã: UTF-8
 
-Gói này dành cho Moodle 5.3.1+. Các phiên bản Moodle khác có thể bổ sung, xóa hoặc đổi tên khóa chuỗi. Nên đối chiếu lại với source của phiên bản Moodle đích trước khi sử dụng cho một phiên bản khác.
+Gói này dành cho Moodle 5.3.2+. Các phiên bản Moodle khác có thể bổ sung, xóa hoặc đổi tên khóa chuỗi. Nên đối chiếu lại với source của phiên bản Moodle đích trước khi sử dụng cho một phiên bản khác.
 
 ## Mức độ bao phủ
 
-Gói đã được đối chiếu với source ngôn ngữ production của Moodle 5.3.1+:
+Gói đã được đối chiếu với source ngôn ngữ production của Moodle 5.3.2+:
 
 - Đã đối chiếu 490 file ngôn ngữ production.
-- Đã kiểm tra 33.159 khóa chuỗi trong source.
+- Đã kiểm tra 33.166 khóa chuỗi trong source.
 - Không còn khóa source nào bị thiếu trong gói hoàn chỉnh.
 - Có 1.312 giá trị vẫn giống tiếng Anh theo chủ ý hoặc vì đó là giá trị trung lập về ngôn ngữ.
 

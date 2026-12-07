@@ -112,3 +112,6 @@ $string['unitx'] = 'Đơn vị {no}';
 $string['xmustbenumeric'] = '{$a} phải là một số.';
 $string['xmustnotbenumeric'] = '{$a} không thể là một số.';
 $string['youmustenteramultiplierhere'] = 'Bạn phải nhập hệ số nhân tại đây.';
+
+// Added for Moodle 5.3.2.
+$string['unitpenaltyappliesto'] = 'Áp dụng cho';

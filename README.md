@@ -2,15 +2,15 @@
 
 # Moodle Vietnamese Language Pack
 
-Vietnamese language pack and custom language strings for **Moodle LMS 5.3.1+**.
+Vietnamese language pack and custom language strings for **Moodle LMS 5.3.2+**.
 
-This repository contains the completed Vietnamese custom language package used to translate Moodle 5.3.1+ core strings while preserving English values that are intentionally language-neutral, technical, or required by the platform.
+This repository contains the completed Vietnamese custom language package used to translate Moodle 5.3.2+ core strings while preserving English values that are intentionally language-neutral, technical, or required by the platform.
 
 ## Features
 
-- Covers the Moodle 5.3.1+ production language source.
-- Includes all source string identifiers found in the Moodle 5.3.1+ core source used for this package.
-- Includes Vietnamese translations for 41 strings that were missing from the original package.
+- Covers the Moodle 5.3.2+ production language source.
+- Includes all source string identifiers found in the Moodle 5.3.2+ core source used for this package.
+- Includes Vietnamese translations for 48 strings that were missing from the original package.
 - Preserves intentional English values such as time zones, country codes, technical identifiers, product names, and other values that should not be translated.
 - Includes the `theme_academi.php` custom theme strings supplied with the original package.
 
@@ -20,7 +20,7 @@ This repository contains the completed Vietnamese custom language package used t
 MoodleVietHoa/
 ├── customlang/                         # Import-ready PHP language files
 ├── dist/
-│   └── customlang_vi_moodle531_completed.zip
+│   └── customlang_vi_moodle532_completed.zip
 ├── LICENSE                              # GNU GPL v3.0 text
 ├── README.md                            # English documentation
 └── README.vi.md                         # Vietnamese documentation
@@ -30,7 +30,7 @@ The files in `customlang/` are kept as a flat collection of PHP language files t
 
 ## Installation
 
-1. Download the latest ZIP from [`dist/customlang_vi_moodle531_completed.zip`](dist/customlang_vi_moodle531_completed.zip), or create a ZIP containing the PHP files directly inside `customlang/`.
+1. Download the latest ZIP from [`dist/customlang_vi_moodle532_completed.zip`](dist/customlang_vi_moodle532_completed.zip), or create a ZIP containing the PHP files directly inside `customlang/`.
 2. In Moodle, sign in as an administrator.
 3. Open **Site administration → Language → Language customisation**.
 4. Select Vietnamese (`vi`) and load the language pack if required.
@@ -41,19 +41,19 @@ The exact menu labels can vary slightly depending on your Moodle administration 
 
 ## Compatibility
 
-- Target version: **Moodle LMS 5.3.1+**
-- Source branch/release used for comparison: **MOODLE_5031 / Moodle 5.3.1+**
+- Target version: **Moodle LMS 5.3.2+**
+- Source branch/release used for comparison: **MOODLE_5032 / Moodle 5.3.2+**
 - Package format: Moodle custom language PHP files
 - Encoding: UTF-8
 
-This package is intended for Moodle 5.3.1+. Later Moodle versions may add, remove, or rename language string identifiers. Review the package against the target Moodle source before using it on another major or minor release.
+This package is intended for Moodle 5.3.2+. Later Moodle versions may add, remove, or rename language string identifiers. Review the package against the target Moodle source before using it on another major or minor release.
 
 ## Coverage
 
-The package was compared with the Moodle 5.3.1+ production language source:
+The package was compared with the Moodle 5.3.2+ production language source:
 
 - 490 production language files were compared.
-- 33,159 source string identifiers were checked.
+- 33,166 source string identifiers were checked.
 - 0 source identifiers remain missing in this completed package.
 - 1,312 values remain identical to the English source by design or because they are language-neutral values.
 

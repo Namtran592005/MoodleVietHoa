@@ -161,3 +161,6 @@ $string['zerosignificantfiguresnotallowed'] = 'Câu trả lời đúng không th
 // Added for Moodle 5.3.1+ missing strings.
 $string['item(s)'] = 'mục';
 $string['lastitem(s)'] = 'các mục cuối cùng';
+
+// Added for Moodle 5.3.2.
+$string['setstodisplay'] = 'Các bộ giá trị cần hiển thị';

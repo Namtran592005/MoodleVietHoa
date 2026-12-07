@@ -53,3 +53,6 @@ $string['sortbydates'] = 'Sắp xếp theo ngày';
 $string['timeline'] = 'Dòng thời gian';
 $string['timeline:myaddinstance'] = 'Thêm khối dòng thời gian mới vào Bảng điều khiển';
 $string['viewcourse'] = 'Xem khóa học';
+
+// Added for Moodle 5.3.2.
+$string['ariaactionitemcount'] = '{$a} mục cần xử lý';
